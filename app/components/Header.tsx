@@ -8,7 +8,7 @@ export default function Header() {
         <div className="header-logo">
           <Smile className="w-7 h-7 text-teal-400" />
           <div>
-            <Link href="/"><h1 className="header-title">Diş Eti Asistanı</h1></Link>
+            <Link href="/"><h1 className="header-title">Diş Sağlığı Asistanı</h1></Link>
             <p className="header-subtitle">Yapay Zeka Destekli Periodontoloji Rehberi</p>
           </div>
         </div>
