@@ -1,5 +1,21 @@
 {
   "name": "gum-health-assistant",
+  "author": "Azizham66 (Abdulaziz Hamzah)",
+  "homepage": "https://gum-health-assistant.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Azizham66/gum-health-assistant.git"
+  },
+  "keywords": [
+    "gum-health-assistant",
+    "oral",
+    "teeth",
+    "dentist",
+    "periodontics",
+    "periodontist",
+    "gum-disease",
+    "gum-health"
+  ],
   "version": "0.1.0",
   "private": true,
   "scripts": {
