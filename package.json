@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "vercel-build": "tsc --noEmit && next build",
+    "vercel-build": "npm run lint && tsc --noEmit && next build",
     "start": "next start",
     "lint": "eslint",
     "deploy": "vercel --prod"
