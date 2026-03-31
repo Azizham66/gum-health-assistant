@@ -11,4 +11,5 @@ export const env = {
   PORT: process.env.PORT ?? "3000",
   NODE_ENV: process.env.NODE_ENV ?? "development",
   GEMINI_MODEL: process.env.GEMINI_MODEL ?? "gemini-2.5-flash",
+  SUPER_USER_SECRET: process.env.SUPER_USER_SECRET ?? "",
 } as const;
