@@ -81,7 +81,8 @@ export default function LandingPage() {
       </main>
 
       <footer className="border-t border-white/10 py-8 text-center text-slate-500 text-sm mt-auto">
-        <p>Diş Eti Asistanı MVP v1.0 &mdash; Tıbbi tavsiye veya teşhis yerine geçmez.</p>
+        <p>Diş Sağlığı Asistanı &mdash; Tıbbi tavsiye veya teşhis yerine geçmez.</p>
+        <p>&copy; 2026 Diş Sağlığı Asistanı. Tüm hakları saklıdır.</p>
       </footer>
     </div>
   );
