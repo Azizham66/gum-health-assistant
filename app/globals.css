@@ -511,6 +511,7 @@ html, body {
 
   .sidebar-hamburger { display: flex; align-items: center; justify-content: center; }
   .sidebar-overlay   { display: block; }
+  .conv-delete-btn { opacity: 1; }
 
   .header-subtitle { display: none; }
   .header-inner { padding: 0 1rem 0 3.5rem; }
