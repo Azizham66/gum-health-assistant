@@ -12,15 +12,21 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Geçersiz istek.' }, { status: 400 });
     }
 
-    // Rate limiting
-    const ip = req.headers.get('x-forwarded-for') ?? '127.0.0.1';
-    const { success } = await ratelimit.limit(ip);
+    // Rate limiting (optional: only if KV is configured)
+    if (process.env.KV_REST_API_URL) {
+      try {
+        const ip = req.headers.get('x-forwarded-for') ?? '127.0.0.1';
+        const { success } = await ratelimit.limit(ip);
 
-    if (!success) {
-      return NextResponse.json(
-        { error: 'Çok fazla istek gönderdiniz. Lütfen 10 saniye bekleyip tekrar deneyin.' },
-        { status: 429 }
-      );
+        if (!success) {
+          return NextResponse.json(
+            { error: 'Çok fazla istek gönderdiniz. Lütfen 10 saniye bekleyip tekrar deneyin.' },
+            { status: 429 }
+          );
+        }
+      } catch (limitErr) {
+        console.error('Rate limiting error (skipping):', limitErr);
+      }
     }
     
     const model = genAI.getGenerativeModel({

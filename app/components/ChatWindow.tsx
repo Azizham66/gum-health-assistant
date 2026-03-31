@@ -47,12 +47,24 @@ export default function ChatWindow({ conversation, onUpdate, isTemporary }: Chat
         }),
       });
 
-      const data = await res.json();
+      let data;
+      try {
+        const text = await res.text();
+        try {
+          data = JSON.parse(text);
+        } catch {
+          console.error('Server returned non-JSON response:', text.slice(0, 500));
+          throw new Error(`Sunucu hatası (${res.status}): Lütfen Vercel loglarını kontrol edin.`);
+        }
+      } catch (parseErr: any) {
+        throw parseErr;
+      }
 
       if (!res.ok || data.error) {
+        const errorMessage = data.error || `Hata ${res.status}`;
         const errReply: ParsedReply = {
-          answer: data.error ?? 'Bir hata oluştu. Lütfen tekrar deneyin.',
-          warning: 'Teknik bir sorun yaşandı.',
+          answer: errorMessage,
+          warning: 'Lütfen tekrar deneyin.',
         };
         const errMsg: Message = { role: 'model', content: JSON.stringify(errReply) };
         onUpdate({ ...optimisticConvo, messages: [...updatedMessages, errMsg] });
