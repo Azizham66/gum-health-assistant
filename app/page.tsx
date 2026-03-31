@@ -1,65 +1,88 @@
-import Image from "next/image";
+import Link from 'next/link';
+import { ShieldCheck, Zap, Activity, ArrowRight, Ghost } from 'lucide-react';
 
-export default function Home() {
+export default function LandingPage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="h-full bg-[#060d1a] text-white flex flex-col font-sans selection:bg-teal-500/30 overflow-y-auto w-full">
+      {/* Navbar */}
+      <nav className="flex items-center justify-between p-6 max-w-6xl mx-auto w-full">
+        <div className="flex items-center gap-2">
+           <img src="/icon.svg" alt="Logo" className="w-8 h-8" />
+           <span className="font-bold text-lg tracking-tight">Diş Eti Asistanı</span>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+        <Link href="/chat" className="text-sm font-medium text-slate-300 hover:text-white transition-colors">
+          Uygulamaya Git
+        </Link>
+      </nav>
+
+      {/* Hero Section */}
+      <main className="flex-1 flex flex-col items-center justify-center text-center px-4 pt-16 pb-32">
+        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-teal-500/10 border border-teal-500/20 text-teal-400 text-xs font-semibold uppercase tracking-widest mb-10 animate-fade-in shadow-[0_0_20px_-5px_rgba(45,212,191,0.3)]">
+          <span className="relative flex h-2 w-2">
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
+            <span className="relative inline-flex rounded-full h-2 w-2 bg-teal-500"></span>
+          </span>
+          Yapay Zeka Destekli
+        </div>
+        
+        <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight mb-8 max-w-4xl text-transparent bg-clip-text bg-linear-to-br from-white to-slate-400 leading-tight">
+          Ağız Sağlığınız İçin <br className="hidden md:block" />
+          <span className="text-transparent bg-clip-text bg-linear-to-r from-teal-400 to-emerald-400">Akıllı Sağlık Rehberi</span>
+        </h1>
+        
+        <p className="text-lg md:text-xl text-slate-400 max-w-2xl mb-12 leading-relaxed font-light">
+          Diş eti hastalıkları, tedavi yöntemleri ve ağız bakım rutinleri hakkında saniyeler içinde kanıta dayalı bilgi alın. 
+          KVKK uyumlu, tamamen ücretsiz ve güvenilir yeni nesil asistanınız.
+        </p>
+
+        <div className="flex flex-col sm:flex-row items-center gap-4">
+          <Link 
+            href="/chat" 
+            className="group relative inline-flex items-center justify-center px-8 py-4 font-bold text-black bg-linear-to-r from-teal-400 to-emerald-400 rounded-2xl hover:from-teal-300 hover:to-emerald-300 transition-all duration-300 shadow-[0_0_40px_-10px_rgba(45,212,191,0.6)] hover:shadow-[0_0_60px_-15px_rgba(45,212,191,0.8)] hover:-translate-y-1"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            Hemen Sormaya Başla
+            <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
+          </Link>
+          <Link 
+            href="/chat?temporary-chat=true" 
+            className="group relative inline-flex items-center justify-center px-6 py-4 font-semibold text-slate-300 bg-white/5 border border-white/10 rounded-2xl hover:bg-white/10 transition-all duration-300 hover:-translate-y-1"
           >
-            Documentation
-          </a>
+            <Ghost className="w-5 h-5 mr-2" />
+            Geçici Sohbet Başlat
+          </Link>
+        </div>
+
+        {/* Features / Trust Badges */}
+        <div className="grid md:grid-cols-3 gap-8 mt-28 max-w-5xl mx-auto w-full text-left">
+          <div className="p-8 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-md hover:bg-white/10 transition-colors">
+            <div className="w-12 h-12 rounded-xl bg-teal-500/20 flex items-center justify-center mb-5 text-teal-400">
+              <Zap className="w-6 h-6" />
+            </div>
+            <h3 className="text-xl font-bold mb-3">Anında Yanıt</h3>
+            <p className="text-slate-400 text-sm leading-relaxed">Merak ettiğiniz tüm diş eti sorunları için beklemeden, saniyeler içinde zengin içerikli bilgi alın.</p>
+          </div>
+          
+          <div className="p-8 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-md hover:bg-white/10 transition-colors">
+            <div className="w-12 h-12 rounded-xl bg-sky-500/20 flex items-center justify-center mb-5 text-sky-400">
+              <ShieldCheck className="w-6 h-6" />
+            </div>
+            <h3 className="text-xl font-bold mb-3">%100 Gizlilik</h3>
+            <p className="text-slate-400 text-sm leading-relaxed">Tüm sohbetler cihazınızda lokal olarak saklanır. Verileriniz sunuculara kaydedilmez veya pazarlanmaz.</p>
+          </div>
+          
+          <div className="p-8 rounded-3xl bg-white/5 border border-white/10 backdrop-blur-md hover:bg-white/10 transition-colors">
+            <div className="w-12 h-12 rounded-xl bg-purple-500/20 flex items-center justify-center mb-5 text-purple-400">
+              <Activity className="w-6 h-6" />
+            </div>
+            <h3 className="text-xl font-bold mb-3">Bilimsel Kaynaklar</h3>
+            <p className="text-slate-400 text-sm leading-relaxed">DSÖ ve Türk Dişhekimleri Birliği gibi güvenilir sağlık kurumlarının yönergelerine dayanan kesin yanıtlar üretir.</p>
+          </div>
         </div>
       </main>
+
+      <footer className="border-t border-white/10 py-8 text-center text-slate-500 text-sm mt-auto">
+        <p>Diş Eti Asistanı MVP v1.0 &mdash; Tıbbi tavsiye veya teşhis yerine geçmez.</p>
+      </footer>
     </div>
   );
 }
