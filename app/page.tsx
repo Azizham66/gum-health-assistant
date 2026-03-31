@@ -8,7 +8,7 @@ export default function LandingPage() {
       <nav className="flex items-center justify-between p-6 max-w-6xl mx-auto w-full">
         <div className="flex items-center gap-2">
            <img src="/icon.svg" alt="Logo" className="w-8 h-8" />
-           <span className="font-bold text-lg tracking-tight">Diş Eti Asistanı</span>
+           <span className="font-bold text-lg tracking-tight">Diş Sağlığı Asistanı</span>
         </div>
         <Link href="/chat" className="text-sm font-medium text-slate-300 hover:text-white transition-colors">
           Uygulamaya Git
