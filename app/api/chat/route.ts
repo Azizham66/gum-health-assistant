@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { genAI, SYSTEM_PROMPT, SAFETY_SETTINGS } from '@/app/lib/gemini';
+import { ratelimit } from '@/app/lib/ratelimit';
 import type { Message, ParsedReply } from '@/app/types/chat';
 
 export async function POST(req: NextRequest) {
@@ -9,6 +10,17 @@ export async function POST(req: NextRequest) {
 
     if (!messages.length || messages[messages.length - 1].role !== 'user') {
       return NextResponse.json({ error: 'Geçersiz istek.' }, { status: 400 });
+    }
+
+    // Rate limiting
+    const ip = req.headers.get('x-forwarded-for') ?? '127.0.0.1';
+    const { success } = await ratelimit.limit(ip);
+
+    if (!success) {
+      return NextResponse.json(
+        { error: 'Çok fazla istek gönderdiniz. Lütfen 10 saniye bekleyip tekrar deneyin.' },
+        { status: 429 }
+      );
     }
     
     const model = genAI.getGenerativeModel({
