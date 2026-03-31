@@ -91,7 +91,7 @@ export default function Sidebar({
         <div className="sidebar-header">
           <Smile className="w-6 h-6 text-teal-400" />
           <span className="sidebar-brand flex items-center gap-2">
-            Diş Eti Asistanı
+            Diş Sağlığı Asistanı
             {isTemporary && <span className="text-[10px] bg-white/10 px-2 py-0.5 rounded text-slate-300 font-normal border border-white/5 flex items-center gap-1"><Ghost className="w-3 h-3" />Geçici</span>}
           </span>
         </div>
