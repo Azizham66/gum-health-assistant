@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import type { Conversation } from '@/app/types/chat';
 import { Smile, Menu, X, Plus, MessageSquare, Trash2, Settings, Ghost } from 'lucide-react';
 
