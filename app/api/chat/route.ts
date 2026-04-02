@@ -33,7 +33,7 @@ export async function POST(req: NextRequest) {
       model: process.env.GEMINI_MODEL || 'gemini-2.5-flash',
       systemInstruction: SYSTEM_PROMPT,
       safetySettings: SAFETY_SETTINGS,
-      // @ts-ignore
+      // @ts-expect-error the googleSearch tool doesn't exist in the type Tool
       tools: [{ googleSearch: {} }],
     });
 
