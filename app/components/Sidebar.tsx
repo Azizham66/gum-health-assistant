@@ -2,7 +2,8 @@
 
 import { useState } from 'react';
 import type { Conversation } from '@/app/types/chat';
-import { Smile, Menu, X, Plus, MessageSquare, Trash2, Settings, Ghost } from 'lucide-react';
+import { Menu, X, Plus, MessageSquare, Trash2, Settings, Ghost } from 'lucide-react';
+import Image from 'next/image';
 
 const STORAGE_KEY = 'dis_eti_conversations';
 
@@ -89,7 +90,7 @@ export default function Sidebar({
       <aside className={`sidebar ${isOpen ? 'sidebar--open' : ''}`}>
         {/* Logo + title */}
         <div className="sidebar-header">
-          <Smile className="w-6 h-6 text-teal-400" />
+          <Image src="/icon.svg" alt="Logo" className="w-7 h-7" width={28} height={28} />
           <span className="sidebar-brand flex items-center gap-2">
             PerioBot
             {isTemporary && <span className="text-[10px] bg-white/10 px-2 py-0.5 rounded text-slate-300 font-normal border border-white/5 flex items-center gap-1"><Ghost className="w-3 h-3" />Geçici</span>}
