@@ -72,7 +72,7 @@ export default function ChatInput({ onSend, isLoading }: ChatInputProps) {
 
       {/* Static health warning – always visible */}
       <p className="health-warning-text">
-        ⚠️ Diş Eti Asistanı yapay zeka tarafından üretilen yanıtlar sağlar. Bu yanıtlar tıbbi tavsiye yerine geçmez. Ciddi sağlık sorunları için lütfen bir diş hekimine veya periodontoloji uzmanına başvurun.
+        ⚠️ PerioBot yapay zeka tarafından üretilen yanıtlar sağlar. Bu yanıtlar tıbbi tavsiye yerine geçmez. Ciddi sağlık sorunları için lütfen bir diş hekimine veya periodontoloji uzmanına başvurun.
       </p>
     </div>
   );

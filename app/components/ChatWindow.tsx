@@ -8,7 +8,7 @@ import { Smile, Ghost } from 'lucide-react';
 
 const GREETING: ParsedReply = {
   answer:
-    `Merhaba! Ben **Diş Eti Asistanı**. \n\nDiş eti sağlığı, diş eti hastalıkları, tedavi yöntemleri ve ağız hijyeni hakkında sorularınızı yanıtlamak için buradayım.\n\nSize nasıl yardımcı olabilirim?`,
+    `Merhaba! Ben **PerioBot**. \n\nDiş eti sağlığı, diş eti hastalıkları, tedavi yöntemleri ve ağız hijyeni hakkında sorularınızı yanıtlamak için buradayım.\n\nSize nasıl yardımcı olabilirim?`,
 };
 
 interface ChatWindowProps {
@@ -56,7 +56,7 @@ export default function ChatWindow({ conversation, onUpdate, isTemporary }: Chat
           console.error('Server returned non-JSON response:', text.slice(0, 500));
           throw new Error(`Sunucu hatası (${res.status}): Lütfen Vercel loglarını kontrol edin.`);
         }
-      } catch (parseErr: any) {
+      } catch (parseErr: unknown) {
         throw parseErr;
       }
 

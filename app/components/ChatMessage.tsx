@@ -41,7 +41,7 @@ export default function ChatMessage({ role, reply, content, onRetry }: ChatMessa
   return (
     <div className="flex items-start gap-3 mb-4 animate-fade-in">
       {/* Avatar */}
-      <div className="ai-avatar" aria-label="Diş Eti Asistanı">
+      <div className="ai-avatar" aria-label="PerioBot">
         <Smile className="w-5 h-5 text-teal-400" />
       </div>
 

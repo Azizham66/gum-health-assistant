@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { ShieldCheck, Zap, Activity, ArrowRight, Ghost } from 'lucide-react';
+import Image from 'next/image';
 
 export default function LandingPage() {
   return (
@@ -7,8 +8,8 @@ export default function LandingPage() {
       {/* Navbar */}
       <nav className="flex items-center justify-between p-6 max-w-6xl mx-auto w-full">
         <div className="flex items-center gap-2">
-           <img src="/icon.svg" alt="Logo" className="w-8 h-8" />
-           <Link href="/"><span className="font-bold text-lg tracking-tight">Diş Sağlığı Asistanı</span></Link>
+           <Image src="/icon.svg" alt="Logo" className="w-8 h-8" width={32} height={32} />
+           <Link href="/"><span className="font-bold text-lg tracking-tight">PerioBot</span></Link>
         </div>
         <Link href="/chat" className="text-sm font-medium text-slate-300 hover:text-white transition-colors">
           Uygulamaya Git
@@ -81,8 +82,8 @@ export default function LandingPage() {
       </main>
 
       <footer className="border-t border-white/10 py-8 text-center text-slate-500 text-sm mt-auto">
-        <p>Diş Sağlığı Asistanı &mdash; Tıbbi tavsiye veya teşhis yerine geçmez.</p>
-        <p>&copy; 2026 Diş Sağlığı Asistanı. Tüm hakları saklıdır.</p>
+        <p>PerioBot &mdash; Tıbbi tavsiye veya teşhis yerine geçmez.</p>
+        <p>&copy; 2026 PerioBot. Tüm hakları saklıdır.</p>
       </footer>
     </div>
   );
