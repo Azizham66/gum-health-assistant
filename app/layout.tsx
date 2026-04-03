@@ -6,7 +6,7 @@ const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] });
 const geistMono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Diş Eti Asistanı — Yapay Zeka Destekli Periodontoloji Rehberi',
+  title: 'PerioBot — Yapay Zeka Destekli Periodontoloji Rehberi',
   description:
     'Diş eti sağlığı, diş eti hastalıkları ve tedavi yöntemleri hakkında profesyonel yapay zeka destekli bilgi platformu.',
   manifest: '/manifest.json',
