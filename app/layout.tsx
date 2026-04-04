@@ -11,8 +11,8 @@ export const metadata: Metadata = {
     'Diş eti sağlığı, diş eti hastalıkları ve tedavi yöntemleri hakkında profesyonel yapay zeka destekli bilgi platformu.',
   manifest: '/manifest.json',
   icons: {
-    icon: '/icon2.png',
-    apple: '/icon2.png',
+    icon: '/icon2.png?v=1',
+    apple: '/icon2.png?v=1',
   },
   appleWebApp: {
     title: 'Nutrident-Health',
