@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
 
@@ -10,12 +10,17 @@ export const metadata: Metadata = {
   description:
     'Diş eti sağlığı, diş eti hastalıkları ve tedavi yöntemleri hakkında profesyonel yapay zeka destekli bilgi platformu.',
   manifest: '/manifest.json',
-  themeColor: '#060d1a',
   appleWebApp: {
     title: 'Diş Asistanı',
     statusBarStyle: 'black-translucent',
     capable: true,
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: '#060d1a',
+  colorScheme: 'dark',
+  
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
