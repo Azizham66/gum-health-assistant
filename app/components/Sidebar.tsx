@@ -90,9 +90,9 @@ export default function Sidebar({
       <aside className={`sidebar ${isOpen ? 'sidebar--open' : ''}`}>
         {/* Logo + title */}
         <div className="sidebar-header">
-          <Image src="/icon.svg" alt="Logo" className="w-7 h-7" width={28} height={28} />
+          <Image src="/icon2.png" alt="Logo" className="w-8 h-8 object-contain" width={32} height={32} />
           <span className="sidebar-brand flex items-center gap-2">
-            PerioBot
+            Nutrident-Health
             {isTemporary && <span className="text-[10px] bg-white/10 px-2 py-0.5 rounded text-slate-300 font-normal border border-white/5 flex items-center gap-1"><Ghost className="w-3 h-3" />Geçici</span>}
           </span>
         </div>

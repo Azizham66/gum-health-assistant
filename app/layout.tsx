@@ -6,12 +6,12 @@ const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] });
 const geistMono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'PerioBot — Yapay Zeka Destekli Periodontoloji Rehberi',
+  title: 'Nutrident-Health — Yapay Zeka Destekli Periodontoloji Rehberi',
   description:
     'Diş eti sağlığı, diş eti hastalıkları ve tedavi yöntemleri hakkında profesyonel yapay zeka destekli bilgi platformu.',
   manifest: '/manifest.json',
   appleWebApp: {
-    title: 'Diş Asistanı',
+    title: 'Nutrident-Health',
     statusBarStyle: 'black-translucent',
     capable: true,
   },
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   themeColor: '#060d1a',
   colorScheme: 'dark',
-  
+
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

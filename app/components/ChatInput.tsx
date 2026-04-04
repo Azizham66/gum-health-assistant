@@ -72,7 +72,7 @@ export default function ChatInput({ onSend, isLoading }: ChatInputProps) {
 
       {/* Static health warning – always visible */}
       <p className="health-warning-text">
-        ⚠️ PerioBot yapay zeka tarafından üretilen yanıtlar sağlar. Bu yanıtlar tıbbi tavsiye yerine geçmez. Ciddi sağlık sorunları için lütfen bir diş hekimine veya periodontoloji uzmanına başvurun.
+        ⚠️ Nutrident-Health yapay zeka tarafından üretilen yanıtlar sağlar. Bu yanıtlar tıbbi tavsiye yerine geçmez. Ciddi sağlık sorunları için lütfen bir diş hekimine veya periodontoloji uzmanına başvurun.
       </p>
     </div>
   );

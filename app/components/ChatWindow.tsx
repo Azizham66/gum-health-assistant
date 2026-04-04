@@ -8,7 +8,7 @@ import { Smile, Ghost } from 'lucide-react';
 
 const GREETING: ParsedReply = {
   answer:
-    `Merhaba! Ben **PerioBot**. \n\nDiş eti sağlığı, diş eti hastalıkları, tedavi yöntemleri ve ağız hijyeni hakkında sorularınızı yanıtlamak için buradayım.\n\nSize nasıl yardımcı olabilirim?`,
+    `Merhaba! Ben **Nutrident-Health**. \n\nDiş eti sağlığı, diş eti hastalıkları, tedavi yöntemleri ve ağız hijyeni hakkında sorularınızı yanıtlamak için buradayım.\n\nSize nasıl yardımcı olabilirim?`,
 };
 
 interface ChatWindowProps {
